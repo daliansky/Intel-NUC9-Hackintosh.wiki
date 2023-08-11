@@ -61,3 +61,7 @@
 确认无误后，按 `F10` 保存退出重启即可生效
 
 ![NUC9_BIOS_SETUP_00012](https://raw.githubusercontent.com/daliansky/Intel-NUC9-Hackintosh/main/Docs/images/BIOS/NUC9_BIOS_SETUP_00012.png)
+
+## Intel NUC9 驱动及BIOS下载
+
+请[点击前往]([Support for Intel® NUC 9 Extreme Kit - NUC9i9QNX](https://www.intel.com/content/www/us/en/support/products/190107/intel-nuc/intel-nuc-kits/intel-nuc-kit-with-9th-generation-intel-core-processors/intel-nuc-9-extreme-kit-nuc9i9qnx.html))

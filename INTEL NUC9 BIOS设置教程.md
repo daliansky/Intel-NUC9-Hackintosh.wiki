@@ -64,4 +64,4 @@
 
 ## Intel NUC9 驱动及BIOS下载
 
-请[点击前往]([Support for Intel® NUC 9 Extreme Kit - NUC9i9QNX](https://www.intel.com/content/www/us/en/support/products/190107/intel-nuc/intel-nuc-kits/intel-nuc-kit-with-9th-generation-intel-core-processors/intel-nuc-9-extreme-kit-nuc9i9qnx.html))
+请[点击前往](https://www.asus.com.cn/supportonly/nuc9i9qnx/helpdesk_download/)
